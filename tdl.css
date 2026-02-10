@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #C1CAD6;
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    height: 100vh;
+    position: relative;
+}
+
+.todolist {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    border-radius: 30px;
+    align-items: center;
+}
+
+.input input{
+    margin-top: 15px;
+    width: 310px;
+    height: 35px;
+    border-radius: 4px;
+    outline: none;
+    border: 5px;
+    padding: 3px;
+}
+
+.input button {
+    width: 50px;
+    height: 35px;
+    border-radius: 3px;
+    border: none;
+    background-color: #D4ADCF;
+    font-weight: bold;
+    
+}
+
+.todoitems {
+    margin-top: 30px;
+    background-color: #DDE1E4;
+    width: 390px;
+    max-height: 100vh;
+    padding: 15px;
+    border-radius: 6px;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.edit {
+    background-color: #84E296;
+}
+
+.todoitems button {
+    width: 60px;
+    height: 30px;
+    margin-left: 5px;
+    border-radius: 6px;
+    border: none;
+    font-weight: bolder;
+}
+
+.remove {
+    background-color: rgb(235, 13, 13);
+}
+
+.text {
+    flex: 1;
+    overflow: hidden;
+    white-space: nowrap;
+    margin-right: 10px;
+    text-overflow: ellipsis;
+}
